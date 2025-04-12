@@ -33,3 +33,9 @@
 ## Alert Page
 * Clear Alert should work
 * Filtering should work
+## Policy Page
+* Create a new policy
+* Delete an policy disables it from domain mapping
+* Disabling policy on domain affects hands on
+* Enabling Policy on domain affects hands on
+* updating a policy on domain affects hands on
